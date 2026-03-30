@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu ToDo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Minhas Tarefas</h1>
+    </header>
+
+    <main>
+        <section id="area-cadastro">
+            <h2>Nova Tarefa</h2>
+            <form id="formulario">
+                <input type="text" id="campo-titulo" placeholder="Digite o título" required>
+                <textarea id="campo-desc" placeholder="Detalhes da tarefa..." required></textarea>
+                
+                <select id="campo-prio" required>
+                    <option value="">Selecione a Prioridade</option>
+                    <option value="Baixa">Baixa</option>
+                    <option value="Média">Média</option>
+                    <option value="Alta">Alta</option>
+                </select>
+                
+                <button type="submit" id="btn-add">Salvar Tarefa</button>
+            </form>
+        </section>
+
+        <section id="area-lista">
+            <h2>Lista de Atividades</h2>
+            <input type="text" id="campo-busca" placeholder="Buscar por nome...">
+            <div id="box-tarefas"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Trabalho de Fundamentos da Programação Web</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
